@@ -135,43 +135,7 @@
                 <p class="text-[11px] text-[#6B655D] mt-1 leading-relaxed">
                   Al completar tu registro por primera vez recibes de inmediato el código <strong>TALLER10</strong> con un <strong>10% de descuento</strong> para tu primera compra.
                 </p>
-              </div>
-
-              
-
-              <!-- BLOQUE DE ADMINISTRADOR DESTACADO (si currentRole === 'admin') -->
-              <div v-if="currentRole === 'admin'" class="mb-4">
-                <div class="p-3.5 bg-gradient-to-br from-[#FAF7F2] to-amber-50/50 rounded-2xl border border-amber-200/90 shadow-2xs flex flex-col gap-2.5">
-                  <div class="flex items-center justify-between">
-                    <span class="text-[10px] font-bold uppercase tracking-wider text-amber-900 flex items-center gap-1.5">
-                      <Shield class="w-3.5 h-3.5 text-[#F28482]" />
-                      Acceso Rápido Administrador
-                    </span>
-                    <span class="text-[9px] bg-[#F28482] text-white font-semibold px-2 py-0.5 rounded-full">
-                      Admin
-                    </span>
-                  </div>
-                  <p class="text-[11px] text-[#6B655D] leading-snug">
-                    Entra con permisos totales de modificación y eliminación para la cuenta <strong>Sofia.Tomillo@gmail.com</strong>.
-                  </p>
-                  <button
-                    type="button"
-                    @click="handleAdminQuickLogin"
-                    class="w-full py-2.5 bg-[#F28482] hover:bg-[#E06F6D] text-white rounded-xl text-xs font-semibold transition-all shadow-xs cursor-pointer flex items-center justify-center gap-2"
-                  >
-                    <Shield class="w-4 h-4" />
-                    <span>Entrar como Sofia.Tomillo (Admin)</span>
-                  </button>
-                </div>
-
-                <div class="relative flex items-center justify-center my-3.5">
-                  <div class="border-t border-[#E6DFD5] w-full" />
-                  <span class="bg-white px-3 text-[10px] uppercase tracking-wider text-[#8D857B] shrink-0 font-medium">
-                    o ingresar con Google / Clave
-                  </span>
-                  <div class="border-t border-[#E6DFD5] w-full" />
-                </div>
-              </div>
+              </div
 
               <!-- Botón Principal: Continuar con Google -->
               <button
