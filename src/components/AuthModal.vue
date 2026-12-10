@@ -196,7 +196,7 @@
                     type="email"
                     required
                     v-model="email"
-                    :placeholder="currentRole === 'admin' ? 'admin@ejemplo.com'"
+                    :placeholder="currentRole === 'admin' ? 'admin@ejemplo.com' : 'tumail@prueba.com'"
                     class="w-full px-3 py-2 text-xs bg-[#FAF7F2] border border-[#E6DFD5] rounded-xl focus:outline-none focus:border-[#F28482]"
                   />
                 </div>
